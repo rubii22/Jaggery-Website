@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Jaggery Website Design System - Nature-themed with warm earthy colors
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Jaggery-themed color palette - warm, earthy, natural */
+    --background: 46 20% 97%;
+    --foreground: 25 45% 15%;
+
+    --card: 46 20% 98%;
+    --card-foreground: 25 45% 15%;
+
+    --popover: 46 20% 98%;
+    --popover-foreground: 25 45% 15%;
+
+    /* Rich brown as primary - deep jaggery color */
+    --primary: 25 45% 35%;
+    --primary-foreground: 46 20% 97%;
+
+    /* Golden secondary - jaggery highlight color */
+    --secondary: 43 74% 70%;
+    --secondary-foreground: 25 45% 15%;
+
+    /* Soft cream muted */
+    --muted: 46 20% 92%;
+    --muted-foreground: 25 20% 45%;
+
+    /* Natural green accent */
+    --accent: 120 35% 45%;
+    --accent-foreground: 46 20% 97%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 46 15% 88%;
+    --input: 46 15% 88%;
+    --ring: 43 74% 70%;
+
+    --radius: 0.75rem;
+
+    /* Custom jaggery gradients and colors */
+    --jaggery-brown: 25 45% 35%;
+    --jaggery-light: 25 35% 55%;
+    --jaggery-golden: 43 74% 70%;
+    --jaggery-cream: 46 20% 95%;
+    --nature-green: 120 35% 45%;
+    --nature-light-green: 120 25% 65%;
+
+    /* Beautiful gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(25 45% 35%), hsl(43 74% 60%));
+    --gradient-warm: linear-gradient(180deg, hsl(46 20% 97%), hsl(46 15% 92%));
+    --gradient-golden: linear-gradient(45deg, hsl(43 74% 70%), hsl(43 84% 80%));
+    --gradient-nature: linear-gradient(135deg, hsl(120 35% 45%), hsl(120 25% 65%));
+
+    /* Shadows with jaggery theme */
+    --shadow-warm: 0 10px 30px -10px hsl(25 45% 35% / 0.2);
+    --shadow-golden: 0 5px 20px -5px hsl(43 74% 70% / 0.3);
+
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 25 25% 8%;
+    --foreground: 46 20% 95%;
+
+    --card: 25 25% 10%;
+    --card-foreground: 46 20% 95%;
+
+    --popover: 25 25% 10%;
+    --popover-foreground: 46 20% 95%;
+
+    --primary: 43 74% 70%;
+    --primary-foreground: 25 25% 8%;
+
+    --secondary: 25 25% 15%;
+    --secondary-foreground: 46 20% 95%;
+
+    --muted: 25 25% 12%;
+    --muted-foreground: 46 15% 65%;
+
+    --accent: 120 35% 55%;
+    --accent-foreground: 25 25% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 25% 18%;
+    --input: 25 25% 18%;
+    --ring: 43 74% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  /* Custom jaggery-themed utility classes */
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+  
+  .gradient-golden {
+    background: var(--gradient-golden);
+  }
+  
+  .gradient-nature {
+    background: var(--gradient-nature);
+  }
+  
+  .shadow-warm {
+    box-shadow: var(--shadow-warm);
+  }
+  
+  .shadow-golden {
+    box-shadow: var(--shadow-golden);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
